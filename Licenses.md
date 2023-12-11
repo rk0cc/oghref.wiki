@@ -1,0 +1,1 @@
+OgHref distributes two licenses depending application of using this packages.

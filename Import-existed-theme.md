@@ -106,4 +106,4 @@ class NonMaterialHome extends StatelessWidget {
 
 All themed widgets also shipped with [`OgHrefBuilder`](https://pub.dev/documentation/oghref_builder/latest/builder/OgHrefBuilder-class.html) from [builder package](https://pub.dev/packages/oghref_builder) that a custom widget can be implemented either extending both widgets and states or call factory constructors under `build` method.
 
-For more details on implementing in custom widget, please see [this page](https://github.com/rk0cc/oghref/wiki/Customization-widgets).
+For more details on implementing in custom widget, please see [this page](https://github.com/rk0cc/oghref/wiki/Customization-widgets#using-factory-constructors).

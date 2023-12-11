@@ -95,3 +95,7 @@ class CustomOgHrefBuilderWrapper extends StatelessWidget {
     }
 }
 ```
+
+From given example, `metaInfo` is the only one properties and methods marked as abstract that it must be overridden and required to assign and update new `Future` to retrieve metadata from website URL. Ideally, `metaInfo` should be come from `comstructInfo()` which is responsible for create `Future` of getting metadata and invoke outside the state is forbidden.
+
+Originally, the widgets which building context of metadata information has been implemented in `build(BuildContext)` already that it must be wrap as child widget for wrapping result of link widgets. The purpose of allowing overriding build widget is standardized a finite value of widget size such that resolving fail assertion due to unmeasured sizes for specific widgets when building context of fetched data. Therefore, it is ideally retain code of `build` for majority scenario.

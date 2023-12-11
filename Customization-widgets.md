@@ -4,10 +4,34 @@ However, if want to maximize widget design or even implements dedicated event ha
 
 ## Context
 
+* [Initialization](#initialization)
 * [Using factory constructors](#using-factory-constructors)
     * [`updatable` factory](#updatable-factory)
     * [`runOnce` factory](#runonce-factory)
 * [Extends widgets and states](#extends-widgets-and-states)
+
+## Initialization
+
+### Import dependency
+
+Unless [themed packages](https://github.com/rk0cc/oghref/wiki/Import-existed-theme) have been added into project's dependencies which bundled builder already, it is mandated to add `oghref_builder` into `pubspec.yaml`:
+
+```yaml
+dependencies:
+  oghref_builder: ^3.0.0 # PLease copy version constraint from pub.dev
+```
+
+### Initializer callback
+
+Unlike the themed packages, builder package **does not** defines initializer for binding property parser into `MetaFetch`. Therefore, at least one parsers must be registered into `MetaFetch` under the `main()` method to ensure recognizable on various protocols:
+
+```dart
+void main() {
+    MetaFetch().register(const OpenGraphPropertyParser());
+
+    runApp(const App());
+}
+```
 
 ## Using factory constructors
 

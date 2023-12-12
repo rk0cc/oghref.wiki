@@ -6,7 +6,9 @@ To clarify the conditions of selecting licenses, this article will provides a fl
 
 As mentioned before, unless the new project is only involved the feature extension of model library which AGPL v3 will be affected, most packages will adapted MIT licenses instead. There is a flow chart for describe eligable licenses by determining implementations of packages:
 
-![OgHref Licenses graph](https://github.com/rk0cc/oghref/assets/70585816/a5dc84e1-f08a-4dfd-9af9-3f84c967d7ea)
+![Flow diagraph of choosing licenses depending on package implementation](https://github.com/rk0cc/oghref/assets/70585816/a5dc84e1-f08a-4dfd-9af9-3f84c967d7ea)
+
+According to the diagraph, the only condition that the package will be applied rules of AGPL v3 licenses if and only if attempted to develop new classes from `oghref_models`.
 
 ## Uses cases
 

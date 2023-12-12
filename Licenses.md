@@ -1,1 +1,9 @@
-OgHref distributes two licenses depending application of using this packages.
+OgHref distributes two licenses which named [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.en.html) and [MIT](https://opensource.org/license/mit/) licenses depending application of using this packages. In fews words, AGPL v3 applied if new package published regarding to extending features of `oghref_model` only and MIT license will be used for all Flutter widgets packages instead.
+
+To clarify the conditions of selecting licenses, this article will provides a flow chart for briefly describe which licenses will be affected as well as listing serval uses cases for different scenrino of using OgHref libraries.
+
+## Conditions of selecting licenses
+
+As mentioned before, unless the new project is only involved the feature extension of model library which AGPL v3 will be affected, most packages will adapted MIT licenses instead. There is a flow chart for describe eligable licenses by determining implementations of packages:
+
+## Uses cases

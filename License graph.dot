@@ -6,8 +6,8 @@ digraph OgHrefLicense {
 
     subgraph conditions {
         node [shape=diamond]
-        A [label="Does your package\ncontains inherited classed\nfrom oghref_model?"]
-        B [label="Does your package\nbundled with\nFlutter widgets?\n(Must be access publicly)"]
+        A [label="Does your package\ncontains inherited classes\nfrom oghref_model?"]
+        B [label="Does your package\nmainly served as\nexecutable?"]
     }
 
     subgraph licenseNames {

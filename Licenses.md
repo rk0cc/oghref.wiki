@@ -8,7 +8,6 @@ As mentioned before, unless the new project is only involved the feature extensi
 
 ![Flow diagraph of choosing licenses depending on package implementation](https://github.com/rk0cc/oghref/assets/70585816/6d067841-07c0-425f-aac0-1e52924b73d0)
 
-According to the diagraph, the only condition that the package will be applied rules of AGPL v3 licenses if and only if attempted to develop new classes from `oghref_models`.
+According to the diagraph, the only condition that the package will be applied rules of AGPL v3 licenses if and only if attempted to develop new classes from `oghref_models` and publishs as a new pub package publicly.
 
-## Uses cases
-
+Although it is eligable for using MIT license when the package contains `oghref_model` deployments eventhough it serves for building executable under a console or Flutter as main purpose, to encourage for expanding supported protocols, it is preferred to sperate model classes to a dedicated package and publish under AGPL v3 license.

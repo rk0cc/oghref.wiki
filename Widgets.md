@@ -47,4 +47,4 @@ To activate videos and audios playback supports, these requirments list must be 
 
 <!-- Screenshot table -->
 
-Tile widget enables to display metadata in a limited space to display fundamental information of a link. It has the same layout of card which contains media and text section but ordered horizontally. The media section is restricted to display first index of image with cover fitting mode in a small square spaces that it makes impossible to provide media playback or image changing control. However, for the same reason, it makes entire widget is clickable for opening URL of website.
+Tile widget enables to display metadata in a limited space to display fundamental information of a link. It has the same layout of card which contains media and text section but ordered horizontally. The media section is restricted to display first index of image with cover fitting mode in a small square spaces that it makes impossible to provide media playback or image changing control. However, for the same reason, it makes entire widget is clickable for opening URL of website. For the text section, the context is shown with exact same condition made from card.

@@ -54,7 +54,7 @@ void main() {
 
 ## Implementations
 
-There are two components bundled into themed package namely card and tile. Card provides completed informations of rich information link with video and audio playback supported but occupied more spaces for containing various data. Tile only displays limited informations with the first index of image regarding tags order but minimized occupied spaces. For more details of the widgets, please refer to this page.
+There are two components bundled into themed package namely card and tile. Card provides completed informations of rich information link with video and audio playback supported but occupied more spaces for containing various data. Tile only displays limited informations with the first index of image regarding tags order but minimized occupied spaces. For more details of the widgets, please refer to [this page](Widgets.md).
 
 ### Using Material in other themes
 
@@ -97,4 +97,4 @@ class NonMaterialHome extends StatelessWidget {
 
 All themed widgets also shipped with [`OgHrefBuilder`](https://pub.dev/documentation/oghref_builder/latest/builder/OgHrefBuilder-class.html) from [builder package](https://pub.dev/packages/oghref_builder) that a custom widget can be implemented either extending both widgets and states or call factory constructors under `build` method.
 
-For more details on implementing in custom widget, please see [this page](https://github.com/rk0cc/oghref/wiki/Customization-widgets#using-factory-constructors).
+For more details on implementing in custom widget, please see [this page](Customization-widgets.md#using-factory-constructors).

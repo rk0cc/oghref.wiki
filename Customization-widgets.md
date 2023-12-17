@@ -6,7 +6,7 @@ However, if want to maximize widget design or even implements dedicated event ha
 
 ### Import dependency
 
-Unless [themed packages](https://github.com/rk0cc/oghref/wiki/Import-existed-theme) have been added into project's dependencies which bundled builder already, it is mandated to add `oghref_builder` into `pubspec.yaml`:
+Unless [themed packages](Import-existed-theme.md) have been added into project's dependencies which bundled builder already, it is mandated to add `oghref_builder` into `pubspec.yaml`:
 
 ```yaml
 dependencies:

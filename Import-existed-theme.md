@@ -1,15 +1,6 @@
 OgHref provides three Flutter UI themes depending your preferences which adopted [Material design](https://material.io/), [Apple iOS design](https://developer.apple.com/design/human-interface-guidelines/designing-for-ios) and [Fluent design](https://fluent1.microsoft.design/). All themed packages will provides cards and tile widgets as well as initalizer for setup [`MetaFetch`](https://pub.dev/documentation/oghref_model/latest/model/MetaFetch-class.html) and [video playback from `media_kit`](https://pub.dev/packages/media_kit). 
 In this article, it will demostrate the complete steps for implementing OgHref widgets with provided themes along with additional setup.
 
-## Context
-
-* [Import dependencies](#import-dependencies)
-* [Platform configuration](#platform-configurations)
-* [Initialization](#initialization)
-* [Implementations](#implementations)
-    * [Using Material widgets in other themes](#using-material-in-other-themes)
-    * [Build custom widgets](#build-custom-widgets)
-
 ## Import dependencies
 
 To import OgHref, please either call `pub add` command or edit `pubspec.yaml` file:

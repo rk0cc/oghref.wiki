@@ -2,14 +2,6 @@ Each shipped theme have two predefined widgets which are card and tile for compl
 
 However, if want to maximize widget design or even implements dedicated event handlers, OgHref also provides factory constructors or even allows developers to extends widgets based from [`OgHrefBuilder`](https://pub.dev/documentation/oghref_builder/latest/builder/OgHrefBuilder-class.html) as well as [it's state](https://pub.dev/documentation/oghref_builder/latest/builder/OgHrefBuilderState-class.html). This article will briefly explains two provided factory constructors that have different behaviour when handling widget updates and inherit widgets and states to build a new custom widget based on `OgHrefBuilder`.
 
-## Context
-
-* [Initialization](#initialization)
-* [Using factory constructors](#using-factory-constructors)
-    * [`updatable` factory](#updatable-factory)
-    * [`runOnce` factory](#runonce-factory)
-* [Extends widgets and states](#extends-widgets-and-states)
-
 ## Initialization
 
 ### Import dependency

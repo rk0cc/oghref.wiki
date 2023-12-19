@@ -7,15 +7,15 @@ All screenshots are taken when Flutter native running on Windows 11 and context 
 <table>
     <tr>
         <th>Material</th>
-        <td><img alt="Material themed example programmes screenshot" src="https://pub.dev/packages/oghref_material/versions/1.2.1/gen-res/gen/oghref_material.webp"/></td>
+        <td><img width="500px" alt="Material themed example programmes screenshot" src="https://pub.dev/packages/oghref_material/versions/1.2.1/gen-res/gen/oghref_material.webp"/></td>
     </tr>
     <tr>
         <th>Fluent</th>
-        <td><img alt="Fluent themed example programmes screenshot" src="https://pub.dev/packages/oghref_fluent/versions/1.0.1+1/gen-res/gen/oghref_fluent.webp"/></td>
+        <td><img width="500px" alt="Fluent themed example programmes screenshot" src="https://pub.dev/packages/oghref_fluent/versions/1.0.1+1/gen-res/gen/oghref_fluent.webp"/></td>
     </tr>
     <tr>
         <th>Cupertino</th>
-        <td><img alt="Cupertino themed example programmes screenshot" src="https://pub.dev/packages/oghref_cupertino/versions/1.0.2/gen-res/gen/oghref_cupertino.webp"/></td>
+        <td><img width="500px"alt="Cupertino themed example programmes screenshot" src="https://pub.dev/packages/oghref_cupertino/versions/1.0.2/gen-res/gen/oghref_cupertino.webp"/></td>
     </tr>
 </table>
 

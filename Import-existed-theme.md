@@ -1,5 +1,6 @@
 OgHref provides three Flutter UI themes depending your preferences which adopted [Material design](https://material.io/), [Apple iOS design](https://developer.apple.com/design/human-interface-guidelines/designing-for-ios) and [Fluent design](https://fluent1.microsoft.design/). All themed packages will provides cards and tile widgets as well as initalizer for setup [`MetaFetch`](https://pub.dev/documentation/oghref_model/latest/model/MetaFetch-class.html) and [video playback from `media_kit`](https://pub.dev/packages/media_kit). 
-In this article, it will demostrate the complete steps for implementing OgHref widgets with provided themes along with additional setup.
+
+In this article, it will demostrate the complete steps for implementing OgHref widgets with provided themes along with additional setup. For documentation of widgets which shipped with theme packages, please visit [widgets page in this wiki](https://github.com/rk0cc/oghref/wiki/Widgets).
 
 ## Import dependencies
 

@@ -8,7 +8,8 @@ All screenshots are taken when Flutter native running on Windows 11 and context 
     <tr>
         <th>Material</th>
         <td>
-            <p>Material 2</p>
+            <img width="500px" alt="Material 2 themed example programmes screenshot" src="https://github.com/rk0cc/oghref/assets/70585816/ab96358a-3563-4ce3-8801-8fe916ef800b"/>
+            <p align="center">Material 2</p>
         </td>
         <td>
             <img width="500px" alt="Material 3 themed example programmes screenshot" src="https://pub.dev/packages/oghref_material/versions/1.2.1/gen-res/gen/oghref_material.webp"/>
@@ -18,13 +19,13 @@ All screenshots are taken when Flutter native running on Windows 11 and context 
     <tr>
         <th>Fluent</th>
         <td colspan="2">
-            <img width="500px" alt="Fluent themed example programmes screenshot" src="https://pub.dev/packages/oghref_fluent/versions/1.0.1+1/gen-res/gen/oghref_fluent.webp"/>
+            <p align="center"><img width="500px" alt="Fluent themed example programmes screenshot" src="https://pub.dev/packages/oghref_fluent/versions/1.0.1+1/gen-res/gen/oghref_fluent.webp"/></p>
         </td>
     </tr>
     <tr>
         <th>Cupertino</th>
         <td colspan="2">
-            <img width="500px" alt="Cupertino themed example programmes screenshot" src="https://pub.dev/packages/oghref_cupertino/versions/1.0.2/gen-res/gen/oghref_cupertino.webp"/>
+            <p align="center"><img width="500px" alt="Cupertino themed example programmes screenshot" src="https://pub.dev/packages/oghref_cupertino/versions/1.0.2/gen-res/gen/oghref_cupertino.webp"/></p>
         </td>
     </tr>
 </table>

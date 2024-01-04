@@ -58,7 +58,7 @@ These metadata will be parsed as an iterable [record](https://api.dart.dev/stabl
 
 Giving `<meta>` example from above, the record will be formed as below when printed into console:
 
-```console
+```plain
 (custom:name, John Doe)
 (custom:title, Sample text)
 (custom:url, https://example.com)
@@ -149,7 +149,7 @@ Finally, `MetaInfo` will be created depending current assigned data from `assign
 
 ```dart
 void main() {
-    MetaFetch()
+    MetaFetch.instance
         ..register(const CustomPropertyParser())
         ..primaryPrefix = "custom";
 }

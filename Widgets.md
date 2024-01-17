@@ -12,20 +12,20 @@ All screenshots are taken when Flutter native running on Windows 11 and context 
             <p align="center">Material 2</p>
         </td>
         <td>
-            <img width="500px" alt="Material 3 themed example programmes screenshot" src="https://pub.dev/packages/oghref_material/versions/2.0.1/gen-res/gen/oghref_material.webp"/>
+            <img width="500px" alt="Material 3 themed example programmes screenshot" src="https://media.githubusercontent.com/media/rk0cc/oghref/main/widgets/material/screenshots/oghref_material.png"/>
             <p align="center">Material 3</p>
         </td>
     </tr>
     <tr>
         <th>Fluent</th>
         <td colspan="2">
-            <p align="center"><img width="500px" alt="Fluent themed example programmes screenshot" src="https://pub.dev/packages/oghref_fluent/versions/2.0.1/gen-res/gen/oghref_fluent.webp"/></p>
+            <p align="center"><img width="500px" alt="Fluent themed example programmes screenshot" src="https://media.githubusercontent.com/media/rk0cc/oghref/main/widgets/fluent/screenshots/oghref_fluent.png"/></p>
         </td>
     </tr>
     <tr>
         <th>Cupertino</th>
         <td colspan="2">
-            <p align="center"><img width="500px" alt="Cupertino themed example programmes screenshot" src="https://pub.dev/packages/oghref_cupertino/versions/2.0.1/gen-res/gen/oghref_cupertino.webp"/></p>
+            <p align="center"><img width="500px" alt="Cupertino themed example programmes screenshot" src="https://media.githubusercontent.com/media/rk0cc/oghref/main/widgets/cupertino/screenshots/oghref_cupertino.png"/></p>
         </td>
     </tr>
 </table>

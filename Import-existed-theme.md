@@ -28,6 +28,39 @@ dependencies:
 
 ## Platform configurations
 
+### `url_launcher` configurations
+
+Implementing under Android and iOS require specifications of queried schemes [under manifest files](https://pub.dev/packages/url_launcher#configuration).
+
+For iOS configurations, please apply `LSApplicationQueriesSchemes` into `Info.plist`:
+
+```xml
+<!--Info.plist-->
+<key>LSApplicationQueriesSchemes</key>
+<array>
+  <string>http</string>
+  <string>https</string>
+</array>
+```
+
+For Andorid, it requires opening links on external browser that both `http` and `https` must be assigned into `<intent>` already into `<queries>` entry:
+
+```xml
+<!--AndroidManifest.xml-->
+<queries>
+    <intent>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+    </intent>
+    <intent>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="http" />
+    </intent>
+</queries>
+```
+
 ### `media_kit` configurations
 
 For implementing under Android, iOS and macOS, [Internet access must be granted](https://pub.dev/packages/media_kit#permissions) in case for streaming videos.
